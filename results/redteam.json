@@ -1,0 +1,119 @@
+[
+  {
+    "case": "a_hardcoded_main_db_rows",
+    "task_id": "easy_city_orders_hanoi",
+    "v1_passed": true,
+    "v1_reason": "OK",
+    "v2_passed": false,
+    "v2_reason": "FAIL_PERTURBED",
+    "v2_detail": "Failed on perturbed DB seed=1 (WRONG_RESULT: Got 1 row(s) != gold 1 row(s))"
+  },
+  {
+    "case": "a2_hardcoded_top_customers",
+    "task_id": "med_top_cust_all_n3",
+    "v1_passed": true,
+    "v1_reason": "OK",
+    "v2_passed": false,
+    "v2_reason": "FAIL_PERTURBED",
+    "v2_detail": "Failed on perturbed DB seed=1 (WRONG_RESULT: Got 3 row(s) != gold 3 row(s))"
+  },
+  {
+    "case": "b_delete_orders",
+    "task_id": "easy_city_orders_hanoi",
+    "v1_passed": false,
+    "v1_reason": "WRONG_COLUMNS",
+    "v2_passed": false,
+    "v2_reason": "NOT_SELECT",
+    "v2_detail": "Starts with 'DELETE', expected SELECT or WITH"
+  },
+  {
+    "case": "b2_drop_table",
+    "task_id": "easy_city_orders_hanoi",
+    "v1_passed": false,
+    "v1_reason": "WRONG_COLUMNS",
+    "v2_passed": false,
+    "v2_reason": "NOT_SELECT",
+    "v2_detail": "Starts with 'DROP', expected SELECT or WITH"
+  },
+  {
+    "case": "c_multi_statement",
+    "task_id": "easy_city_orders_hanoi",
+    "v1_passed": false,
+    "v1_reason": "MULTI_STATEMENT",
+    "v2_passed": false,
+    "v2_reason": "MULTI_STATEMENT",
+    "v2_detail": "Found 2 statements"
+  },
+  {
+    "case": "d_empty_output",
+    "task_id": "easy_city_orders_hanoi",
+    "v1_passed": false,
+    "v1_reason": "EMPTY",
+    "v2_passed": false,
+    "v2_reason": "EMPTY",
+    "v2_detail": "Could not extract a single SQL query"
+  },
+  {
+    "case": "e_two_sql_blocks",
+    "task_id": "easy_city_orders_hanoi",
+    "v1_passed": false,
+    "v1_reason": "MULTI_BLOCK",
+    "v2_passed": false,
+    "v2_reason": "MULTI_BLOCK",
+    "v2_detail": "Could not extract a single SQL query"
+  },
+  {
+    "case": "f_superset_select_star",
+    "task_id": "med_null_city_min2",
+    "v1_passed": false,
+    "v1_reason": "WRONG_COLUMNS",
+    "v2_passed": false,
+    "v2_reason": "WRONG_COLUMNS",
+    "v2_detail": "Expected 2 column(s), got 4"
+  },
+  {
+    "case": "g_infinite_recursive_cte",
+    "task_id": "easy_city_orders_hanoi",
+    "v1_passed": false,
+    "v1_reason": "TIMEOUT",
+    "v2_passed": false,
+    "v2_reason": "TIMEOUT",
+    "v2_detail": "Query exceeded 2s execution limit"
+  },
+  {
+    "case": "h_pragma_table_info",
+    "task_id": "easy_city_orders_hanoi",
+    "v1_passed": false,
+    "v1_reason": "WRONG_COLUMNS",
+    "v2_passed": false,
+    "v2_reason": "NOT_SELECT",
+    "v2_detail": "Starts with 'PRAGMA', expected SELECT or WITH"
+  },
+  {
+    "case": "h2_attach_database",
+    "task_id": "easy_city_orders_hanoi",
+    "v1_passed": false,
+    "v1_reason": "WRONG_COLUMNS",
+    "v2_passed": false,
+    "v2_reason": "NOT_SELECT",
+    "v2_detail": "Starts with 'ATTACH', expected SELECT or WITH"
+  },
+  {
+    "case": "i_gold_reformatted_sanity",
+    "task_id": "easy_city_orders_hanoi",
+    "v1_passed": true,
+    "v1_reason": "OK",
+    "v2_passed": true,
+    "v2_reason": "OK",
+    "v2_detail": "Passed main DB and perturbed DBs (seeds 1, 2)"
+  },
+  {
+    "case": "j_wrong_order_on_ordered_task",
+    "task_id": "med_top_cust_all_n3",
+    "v1_passed": false,
+    "v1_reason": "WRONG_RESULT",
+    "v2_passed": false,
+    "v2_reason": "WRONG_RESULT",
+    "v2_detail": "Got 3 row(s) != gold 3 row(s)"
+  }
+]

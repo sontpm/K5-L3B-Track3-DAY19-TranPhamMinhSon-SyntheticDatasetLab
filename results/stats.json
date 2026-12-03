@@ -1,0 +1,303 @@
+{
+  "total_tasks_in_benchmark": 43,
+  "tasks_evaluated": 43,
+  "models": {
+    "gemini-3.5-flash-lite": 172
+  },
+  "temperatures": [
+    0.8
+  ],
+  "total_generated": 172,
+  "api_errors": 0,
+  "evaluated": 172,
+  "passed_before_dedupe": 154,
+  "kept_after_dedupe": 71,
+  "rejected_total": 101,
+  "pass_rate_overall": 0.8953,
+  "pass_rate_by_difficulty": {
+    "easy": {
+      "evaluated": 20,
+      "passed": 20,
+      "pass_rate": 1.0
+    },
+    "medium": {
+      "evaluated": 68,
+      "passed": 66,
+      "pass_rate": 0.9706
+    },
+    "hard": {
+      "evaluated": 84,
+      "passed": 68,
+      "pass_rate": 0.8095
+    }
+  },
+  "rejected_by_reason": {
+    "DUPLICATE": 83,
+    "SQL_ERROR": 16,
+    "WRONG_RESULT": 2
+  },
+  "tasks_mixed_pass_and_fail": 2,
+  "tasks_always_pass": 37,
+  "tasks_always_fail": 4,
+  "fraction_tasks_mixed": 0.0465,
+  "per_task": {
+    "easy_city_orders_danang": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "easy_city_orders_haiphong": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "easy_city_orders_hanoi": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "easy_city_orders_hcmc": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "easy_city_orders_hue": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "hard_cancel_pct_2023": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "hard_cancel_pct_2024": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "hard_cancel_pct_all": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "hard_cancel_pct_min20": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "hard_cancel_pct_top3": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "hard_city_aov_min15": {
+      "evaluated": 4,
+      "passed": 0,
+      "pass_rate": 0.0,
+      "mixed": false
+    },
+    "hard_city_aov_min18": {
+      "evaluated": 4,
+      "passed": 0,
+      "pass_rate": 0.0,
+      "mixed": false
+    },
+    "hard_city_aov_min20": {
+      "evaluated": 4,
+      "passed": 0,
+      "pass_rate": 0.0,
+      "mixed": false
+    },
+    "hard_city_aov_min22": {
+      "evaluated": 4,
+      "passed": 0,
+      "pass_rate": 0.0,
+      "mixed": false
+    },
+    "hard_second_priciest_all_cats": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "hard_second_priciest_books": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "hard_second_priciest_electronics": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "hard_second_priciest_home": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "hard_top_month_2023_all_status": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "hard_top_month_2023_non_cancel": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "hard_top_month_2024_all_status": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "hard_top_month_2024_non_cancel": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "hard_unpurchased_2023": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "hard_unpurchased_2023_non_cancel": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "hard_unpurchased_2024": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "hard_unpurchased_all": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "med_cat_rev_books": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "med_cat_rev_clothing": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "med_cat_rev_electronics": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "med_cat_rev_home": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "med_cat_rev_sports": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "med_no_orders_2023": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "med_no_orders_2024": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "med_no_orders_all": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "med_null_city_min1": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "med_null_city_min2": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "med_null_city_min3": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "med_null_city_non_cancel_min2": {
+      "evaluated": 4,
+      "passed": 3,
+      "pass_rate": 0.75,
+      "mixed": true
+    },
+    "med_top_cust_2023_n3": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "med_top_cust_2024_n3": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "med_top_cust_2024_n5": {
+      "evaluated": 4,
+      "passed": 3,
+      "pass_rate": 0.75,
+      "mixed": true
+    },
+    "med_top_cust_all_n3": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    },
+    "med_top_cust_all_n5": {
+      "evaluated": 4,
+      "passed": 4,
+      "pass_rate": 1.0,
+      "mixed": false
+    }
+  }
+}
